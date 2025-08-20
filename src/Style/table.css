@@ -1,0 +1,118 @@
+/* General container */
+.table-container {
+  margin: 30px auto;
+  max-width: 1200px;
+  overflow-x: auto; /* Enables horizontal scroll for small screens */
+}
+
+/* Table Styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  border-radius: 10px;
+  overflow: hidden;
+  font-family: "Segoe UI", sans-serif;
+  user-select: none;
+}
+
+/* Table Header */
+thead {
+  background-color: #4a90e2;
+  color: white;
+}
+
+thead th {
+  padding: 14px;
+  text-align: left;
+  font-size: 16px;
+  letter-spacing: 0.5px;
+}
+
+/* Table Rows */
+tbody tr {
+  border-bottom: 1px solid #e5e5e5;
+  transition: background 0.2s ease;
+}
+
+tbody tr:hover {
+  background-color: #f5f9ff;
+}
+
+/* Table Cells */
+td {
+  padding: 12px 14px;
+  font-size: 15px;
+  color: #333;
+}
+
+/* Button Styling */
+.btn {
+  display: inline-block;
+  background: linear-gradient(90deg, #4a90e2, #357abd);
+  color: white;
+  padding: 10px 20px;
+  margin-top: 15px;
+  font-size: 15px;
+  font-weight: 500;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: linear-gradient(90deg, #357abd, #2b6aa1);
+  transform: translateY(-2px);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 768px) {
+  thead {
+    display: none; /* Hide header for small screens */
+  }
+
+  table,
+  tbody,
+  tr,
+  td {
+    display: block;
+    width: 100%;
+  }
+
+  tr {
+    margin-bottom: 15px;
+    border-bottom: 2px solid #f0f0f0;
+    background: #fff;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  }
+
+  td {
+    padding: 10px;
+    text-align: right;
+    position: relative;
+  }
+
+  td::before {
+    content: attr(data-label);
+    position: absolute;
+    left: 10px;
+    font-weight: bold;
+    color: #555;
+    text-transform: capitalize;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+    padding: 12px;
+  }
+}
